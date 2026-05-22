@@ -1,0 +1,51 @@
+html {
+  font-size: 10px; /* px 表示“像素（pixel）”: 基础字号为 10 像素 */
+  font-family:
+    "Open Sans", sans-serif; /* 这应该是你从 Google Fonts 得到的其余输出。 */
+}
+
+h1 {
+  font-size: 70px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  padding: 20px 0;
+  color: #2892394b;
+  text-shadow: 3px 3px 1px #2892394b;
+}
+
+p,
+li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+  /* width: 80%; */
+  /* margin: 0 auto; */
+  /* background-color: antiquewhite; */
+  /* text-shadow: 1px 1px 1px rgb(16, 163, 60); */
+  /* display: block; */
+}
+
+/* img[src="../images/firefox-icon.png"] {
+  width: 20%;
+  display: flex;
+} */
+img {
+  width: 400px;
+  display: block;
+  margin: 0 auto;
+}
+
+html {
+  background-color: #2892394b;
+}
+
+body {
+  width: 1000px;
+  margin: 0 auto 100px;
+  background-color: #ff9500a9;
+  padding: 0 20px 100px 20px;
+  border: 5px solid black;
+}
